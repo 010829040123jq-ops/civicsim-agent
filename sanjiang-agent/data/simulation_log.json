@@ -1,0 +1,66 @@
+[
+  {
+    "timestamp": "2026-05-20T09:15:00.000000+08:00",
+    "proposal_id": "drainage_only",
+    "proposal_name": "清淤 + 石砌排水沟",
+    "intervention": "none",
+    "intervention_label": "未干预",
+    "avg_support": 0.72,
+    "support_count": 5,
+    "neutral_count": 1,
+    "oppose_count": 1,
+    "decision": "可推进施工",
+    "water_status": "雨季倒灌风险降低",
+    "key_opponents": [
+      "寨老蒙公"
+    ],
+    "key_supporters": [
+      "吴奶奶",
+      "杨主任",
+      "阿强",
+      "石叔",
+      "林老师"
+    ],
+    "conflict_reason": "寨老仍担心排水沟破坏风水，但健康效果明显",
+    "next_advice": "建议寨老主持动土仪式后施工",
+    "context": {
+      "village": "程阳八寨·平寨",
+      "rainy_season_risk": 0.87,
+      "cultural_value": 0.94,
+      "tourist_flow": "旺季日均300人接触古井",
+      "historical_diarrhea_rate": 0.19
+    }
+  },
+  {
+    "timestamp": "2026-05-30T14:30:00.000000+08:00",
+    "proposal_id": "full_intervention",
+    "proposal_name": "仿木盖板 + 慢滤池 + 砖砌排水沟",
+    "intervention": "none",
+    "intervention_label": "未干预",
+    "avg_support": 0.47,
+    "support_count": 2,
+    "neutral_count": 1,
+    "oppose_count": 4,
+    "decision": "暂缓施工",
+    "water_status": "雨季倒灌风险仍高",
+    "key_opponents": [
+      "寨老蒙公",
+      "吴奶奶",
+      "石叔",
+      "小侗妹"
+    ],
+    "key_supporters": [
+      "阿强",
+      "林老师"
+    ],
+    "conflict_reason": "寨老强烈反对改变古井形态，担心破坏寨礼空间；吴奶奶怕祖先不满；石叔担心分摊费用；儿童因怕鬼而反对加盖",
+    "next_advice": "建议先实施排水沟单独改造 + 寨老专题议事会 + 儿童安全教育",
+    "context": {
+      "village": "程阳八寨·平寨",
+      "rainy_season_risk": 0.87,
+      "cultural_value": 0.94,
+      "tourist_flow": "旺季日均300人接触古井",
+      "historical_diarrhea_rate": 0.19
+    }
+  }
+]

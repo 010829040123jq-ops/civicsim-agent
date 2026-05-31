@@ -1,0 +1,50 @@
+[
+  {
+    "id": "no_action",
+    "name": "不改造（仅清理）",
+    "description": "维持古井现状，雨季前人工清理井台杂草与落叶，不改变结构。",
+    "cost_level": 0.05,
+    "cultural_sensitivity": 0.02,
+    "health_effect": 0.08,
+    "convenience_effect": 0.0,
+    "materials": ["人工保洁"],
+    "construction_days": 1,
+    "maintenance_cost": "极低"
+  },
+  {
+    "id": "drainage_only",
+    "name": "清淤 + 石砌排水沟",
+    "description": "清除井底淤泥，井周铺设卵石明沟，引走雨季积水。保留原青石井圈，不改变取水方式。",
+    "cost_level": 0.28,
+    "cultural_sensitivity": 0.12,
+    "health_effect": 0.44,
+    "convenience_effect": 0.02,
+    "materials": ["卵石", "水泥", "本地青石"],
+    "construction_days": 4,
+    "maintenance_cost": "低"
+  },
+  {
+    "id": "cover_filter",
+    "name": "侗族木盖板 + 粗砂过滤池",
+    "description": "杉木格栅盖（可掀开）+ 井旁粗砂碎石过滤池，过滤后再流入井中。保留古井外观，符合侗族审美。",
+    "cost_level": 0.55,
+    "cultural_sensitivity": 0.35,
+    "health_effect": 0.69,
+    "convenience_effect": -0.08,
+    "materials": ["杉木", "粗砂", "碎石", "防渗布"],
+    "construction_days": 8,
+    "maintenance_cost": "中，每两年换砂"
+  },
+  {
+    "id": "full_intervention",
+    "name": "仿木盖板 + 慢滤池 + 砖砌排水沟",
+    "description": "仿木树脂井盖（防腐蚀）+ 生物慢滤池 + 砖砌排水暗沟。健康效果最佳，但外观现代化较强。",
+    "cost_level": 0.82,
+    "cultural_sensitivity": 0.71,
+    "health_effect": 0.91,
+    "convenience_effect": -0.16,
+    "materials": ["仿木树脂盖", "粗砂", "活性炭", "红砖", "水泥"],
+    "construction_days": 14,
+    "maintenance_cost": "中高，需定期反冲洗"
+  }
+]
